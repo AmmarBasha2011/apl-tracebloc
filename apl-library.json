@@ -1,20 +1,20 @@
 {
-  "name": "tracebloc",
-  "package": "tracebloc",
-  "version": "1.0.0",
-  "title": "مكتبة tracebloc — مكتبة tracebloc للغة APL للغة APL",
-  "description": "مكتبة tracebloc للغة APL. كلمات عربية للغة APL تلف حزمة tracebloc.",
-  "entry": "tracebloc_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "tracebloc"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "tracebloc"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-tracebloc"
+ "name": "tracebloc",
+ "package": "tracebloc",
+ "version": "1.0.0",
+ "title": "مكتبة tracebloc للغة APL",
+ "description": "مكتبة tracebloc للغة APL. كلمات عربية للغة APL تلف حزمة tracebloc.",
+ "entry": "tracebloc_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "tracebloc"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "tracebloc"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-tracebloc"
 }
