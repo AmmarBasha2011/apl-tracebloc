@@ -3,7 +3,7 @@
  "package": "tracebloc",
  "version": "1.0.0",
  "title": "مكتبة tracebloc للغة APL",
- "description": "مكتبة tracebloc للغة APL. كلمات عربية للغة APL تلف حزمة tracebloc.",
+ "description": "تدريب نماذج تعاوني على بيانات ثابتة بأسماء عربية: التجارب والرفع.",
  "entry": "tracebloc_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
